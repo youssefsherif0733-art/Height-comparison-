@@ -1,0 +1,6 @@
+{
+  "name": "StrideScale — 175 cm & 163 cm Side-by-Side Walking Guide",
+  "description": "Compare a 175 cm man and a 163 cm woman walking side by side with an exact-scale animated gait simulator, photo references, posture notes, and landmark alignment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
